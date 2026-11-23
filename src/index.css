@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-white text-navy antialiased; }
+  *:focus-visible { @apply outline-none ring-2 ring-blue ring-offset-2 ring-offset-white; }
+}
+
+@layer components {
+  .container-px { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors duration-200 focus-visible:outline-none; }
+  .btn-primary { @apply btn bg-blue text-white hover:bg-blue-dark; }
+  .btn-secondary { @apply btn bg-navy text-white hover:bg-navy/90; }
+  .btn-outline { @apply btn border border-navy/15 bg-white text-navy hover:border-blue hover:text-blue; }
+  .btn-orange { @apply btn bg-orange text-white hover:bg-orange-dark; }
+  .card { @apply rounded-xl border border-navy/10 bg-white shadow-soft transition-shadow duration-200 hover:shadow-card; }
+  .input { @apply w-full rounded-lg border border-navy/15 bg-white px-4 py-3 text-sm text-navy placeholder:text-muted focus:border-blue focus:ring-1 focus:ring-blue; }
+  .label { @apply mb-1.5 block text-sm font-medium text-navy; }
+  .err { @apply mt-1 text-xs font-medium text-orange; }
+}

@@ -1,0 +1,70 @@
+import { useState } from 'react'
+import { useLang } from '../context/LanguageContext'
+import ProjectCard from '../components/cards/ProjectCard'
+import { projects, projectCategories } from '../data/projects'
+
+export default function Projects() {
+  const [active, setActive] = useState('all')
+  const { t } = useLang()
+ 
+  if (!projects) return <div className="p-20 text-center text-red-500 font-bold">Error: Projects data not found.</div>
+  const filtered = active === 'all' ? projects : projects.filter((p) => p.category === active)
+
+  return (
+    <div className="w-full">
+     
+      <div className="relative bg-navy text-white py-24 lg:py-32 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img
+            src="/images/hero-bg.jpg"
+            alt="Our Projects"
+            className="h-full w-full object-cover opacity-30"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-transparent"></div>
+        </div>
+        <div className="container-px relative z-10">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-orange">Portfolio</p>
+          <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl max-w-3xl">
+            Our Projects
+          </h1>
+          <p className="mt-6 max-w-2xl text-lg text-white/70">
+            A selection of the work we deliver across Sri Lanka.
+          </p>
+        </div>
+      </div>
+
+     
+      <div className="bg-white py-16 sm:py-20 lg:py-24">
+        <div className="container-px">
+           
+          <div className="mb-8 flex flex-wrap gap-2">
+            <button
+              onClick={() => setActive('all')}
+              className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${active === 'all' ? 'bg-navy text-white' : 'bg-light text-navy/70 hover:bg-navy/10'}`}
+            >
+              All
+            </button>
+            {projectCategories.map((c) => (
+              <button
+                key={c}
+                onClick={() => setActive(c)}
+                className={`rounded-full px-4 py-2 text-sm font-medium capitalize transition-colors ${active === c ? 'bg-navy text-white' : 'bg-light text-navy/70 hover:bg-navy/10'}`}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
+
+         
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {filtered.length === 0 ? (
+              <p className="col-span-full py-12 text-center text-muted">No projects found in this category.</p>
+            ) : (
+              filtered.map((p) => <ProjectCard key={p.id} project={p} />)
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}

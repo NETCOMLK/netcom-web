@@ -1,0 +1,15 @@
+{
+  "short_name": "NETCOM",
+  "name": "NETCOM IT SOLUTIONS",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#101B32",
+  "theme_color": "#101B32",
+  "display": "standalone"
+}
