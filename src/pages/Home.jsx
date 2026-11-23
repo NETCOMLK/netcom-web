@@ -316,7 +316,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
+     {/* TESTIMONIALS */}
       <div className="bg-light py-16 sm:py-20 lg:py-24">
         <div className="container-px">
           <div className="mb-12 max-w-3xl mx-auto text-center animate-fade-up">
@@ -324,9 +324,12 @@ export default function Home() {
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">{t('home.testimonialsTitle') || 'What Our Customers Say'}</h2>
             <p className="mt-4 text-base leading-relaxed text-muted">{t('home.testimonialsSub') || 'Building long-term relationships.'}</p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2">
+          
+          {/* 👇 Conditional Grid Logic Here 👇 */}
+          <div className={`mx-auto grid gap-6 ${testimonials.length === 1 ? 'max-w-3xl' : 'sm:grid-cols-2'}`}>
             {testimonials.map((item, i) => <TestimonialCard key={i} item={item} />)}
           </div>
+          
         </div>
       </div>
 
