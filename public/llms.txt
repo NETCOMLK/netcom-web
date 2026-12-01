@@ -2,13 +2,26 @@
 
 > NETCOM IT SOLUTIONS is a leading provider of enterprise-grade IT infrastructure, CCTV surveillance, networking, and security solutions based in Sri Lanka. Established in 2008, we are an authorized dealer for global brands like Dahua, Hikvision, TP-Link, and ZKTeco.
 
+## Official Website Resources
+- [Home](https://www.netcomlk.com/): Official company website.
+- [About Us](https://www.netcomlk.com/about): Company history, mission, and background.
+- [All Services](https://www.netcomlk.com/services): Overview of all IT and security services.
+- [CCTV Solutions](https://www.netcomlk.com/services/cctvSolutions): CCTV installation, IP cameras, and surveillance.
+- [Networking](https://www.netcomlk.com/services/networkSolutions): Network infrastructure, structured cabling, and Wi-Fi.
+- [Access Control](https://www.netcomlk.com/services/accessControl): Biometric attendance and intelligent access systems.
+- [IT Consultancy](https://www.netcomlk.com/services/itConsultancy): Business IT consulting and planning.
+- [Projects](https://www.netcomlk.com/projects): A portfolio of our recent installations.
+- [Partners](https://www.netcomlk.com/partners): Our authorized technology partners and brands.
+- [Customers](https://www.netcomlk.com/customers): Client reviews and trusted businesses.
+- [Contact](https://www.netcomlk.com/contact): Contact information, email, and office location.
+
 ## Core Services
 We provide end-to-end technology solutions, including:
 - **CCTV Surveillance:** High-definition IP and analog camera installation, remote monitoring, and HikCentral Pro setup.
 - **Network Infrastructure:** LAN/WAN setup, structured cabling, Wi-Fi deployment, and router/switch configuration (Omada, Ruijie, Reyee).
 - **Access Control & Attendance:** Biometric systems and smart access control (ZKTeco, Dahua).
 - **PABX Systems:** Enterprise telephone systems (NEC, Panasonic, Grandstream).
-- **SMB IT Consultancy:** Infrastructure planning and technical support for small to medium businesses (SMBs).
+- **IT Consultancy:** Infrastructure planning and technical support for small to medium businesses (SMBs).
 - **Smart Office & Home:** Automation, video intercoms, and smart boards.
 - **Video Conferencing:** Professional audio-visual setups (Logitech).
 
@@ -28,10 +41,10 @@ We provide end-to-end technology solutions, including:
 ## Contact Information
 - **Phone:** +94 35 491 9191
 - **Email:** info@netcomlk.com
-- **WhatsApp:** +94 77 680 7940
-- **Address:** 90/E/1/4 New Kandy Rd Mawanella.
+- **WhatsApp:** +94 35 491 9191
+- **Address:** 90/E/1/4 New Kandy Rd, Malabe, Sri Lanka.
 - **Website:** https://www.netcomlk.com
-- **Business Hours:** Monday to Sunday, 9:00 AM – 6:00 PM.
+- **Business Hours:** Monday to Friday, 9:00 AM – 6:00 PM.
 
 ## Customer Reviews
 - "Excellent service from Netcom CCTV & Networking! Their workmanship is highly professional, neat, clean, and of outstanding quality. Highly recommended!" — MYM Husni, Green Community Experience Center.
