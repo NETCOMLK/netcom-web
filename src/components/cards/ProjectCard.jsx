@@ -1,4 +1,5 @@
 import { MapPin } from 'lucide-react'
+import AnimatedImage from '../common/AnimatedImage'
 
 export default function ProjectCard({ project }) {
   return (
@@ -6,7 +7,7 @@ export default function ProjectCard({ project }) {
      
       {/* Image Container */}
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy/5">
-        <img
+        <AnimatedImage
           src={project.image}
           alt={project.title}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"

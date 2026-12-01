@@ -219,7 +219,7 @@ ${formData.message}
               <label className="label">Service Required *</label>
               <select className="input" value={formData.service} onChange={(e) => setFormData({...formData, service: e.target.value})}>
                 <option value="General Inquiry">General Inquiry</option>
-                <option value="IT Consultancy">IT Consultancy</option>
+                <option value=" SMB IT Consultancy">SMB IT Consultancy</option>
                 <option value="Network Solutions">Network Solutions</option>
                 <option value="CCTV Solutions">CCTV Solutions</option>
                 <option value="Fire & Security">Fire & Security</option>

@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { Menu, X, Headset } from 'lucide-react' // 👈 Imported Headset
+import { Menu, X, Headset } from 'lucide-react'
 import { useLang } from '../../context/LanguageContext'
 import LanguageSwitcher from './LanguageSwitcher'
 import Button from '../common/Button'
-import WhatsAppTicketModal from '../forms/WhatsAppTicketModal' // 👈 Imported Modal
+import WhatsAppTicketModal from '../forms/WhatsAppTicketModal'
 import { siteConfig } from '../../config/siteConfig'
 import logoFull from '../../assets/logo-full.png' 
 
@@ -19,7 +19,7 @@ export default function Navbar() {
   const { t } = useLang()
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const [isSupportModalOpen, setIsSupportModalOpen] = useState(false) // 👈 State for Modal
+  const [isSupportModalOpen, setIsSupportModalOpen] = useState(false)
   const { pathname } = useLocation()
 
   useEffect(() => { setOpen(false) }, [pathname])
@@ -41,26 +41,39 @@ export default function Navbar() {
             <img 
               src={logoFull} 
               alt="NETCOM IT SOLUTIONS" 
+              // 👇 Added mix-blend-multiply to remove the white box 👇
               className="h-10 sm:h-12 w-auto object-contain mix-blend-multiply" 
             />
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+          <nav className="hidden items-center gap-2 lg:flex" aria-label="Main navigation">
             {links.map((k) => (
               <NavLink
                 key={k}
                 to={paths[k]}
                 end={k === 'home'}
                 className={({ isActive }) =>
-                  `rounded-md px-3 py-2 text-sm font-medium transition-colors ${isActive ? 'text-blue' : 'text-navy/80 hover:text-blue'}`
+                  `group relative px-3 py-2 text-sm font-medium transition-colors ${
+                    isActive ? 'text-blue' : 'text-navy/80 hover:text-blue'
+                  }`
                 }
               >
-                {t(`nav.${k}`)}
+                {({ isActive }) => (
+                  <>
+                    {t(`nav.${k}`)}
+                    {/* Animated Underline */}
+                    <span 
+                      className={`absolute bottom-0 left-3 right-3 h-0.5 bg-blue transition-transform duration-300 origin-left ${
+                        isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+                      }`} 
+                    />
+                  </>
+                )}
               </NavLink>
             ))}
             
-            {/* 👇 Support Link 👇 */}
+            {/* Support Link */}
             <button
               onClick={() => setIsSupportModalOpen(true)}
               className="flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-bold text-orange transition-colors hover:bg-orange/5 hover:text-orange-dark"
@@ -105,7 +118,6 @@ export default function Navbar() {
                 </NavLink>
               ))}
 
-              {/* 👇 Mobile Support Button 👇 */}
               <button
                 onClick={() => {
                   setOpen(false)
@@ -126,7 +138,6 @@ export default function Navbar() {
         )}
       </header>
 
-      {/* 👇 The Modal 👇 */}
       <WhatsAppTicketModal 
         isOpen={isSupportModalOpen} 
         onClose={() => setIsSupportModalOpen(false)} 

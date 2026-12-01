@@ -10,6 +10,7 @@ import { serviceKeys } from '../data/services'
 import { projects } from '../data/projects'
 import { testimonials } from '../data/customers'
 import { siteConfig } from '../config/siteConfig'
+import AnimatedImage from '../components/common/AnimatedImage'
 
 // 👇 The Enhanced Typing Effect Component
 const TypingLoop = ({ words }) => {
@@ -125,10 +126,10 @@ export default function Home() {
         
         {/* FULL BACKGROUND IMAGE */}
         <div className="absolute inset-0 z-0">
-          <img 
+          <AnimatedImage
             src="/images/projects/team.jpg" 
             alt="NETCOM Team Background" 
-            className="h-full w-full object-cover opacity-30"
+            className="h-full w-full object-cover opacity-75"
           />
           {/* Dark overlay for readability */}
           <div className="absolute inset-0 bg-navy/60"></div>
@@ -178,9 +179,9 @@ export default function Home() {
 
       {/* TRUSTED BRANDS MARQUEE */}
       <div className="border-b border-navy/5 bg-white py-10 marquee-container overflow-hidden">
-        <p className="text-center text-[10px] font-bold uppercase tracking-wider text-muted mb-6">
-          Our Trusted Brands
-        </p>
+        <p className="text-center text-xs font-bold uppercase tracking-widest text-muted mb-10">
+            Our Trusted Brands
+          </p>
         
         <div className="relative flex overflow-hidden">
           <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-white to-transparent z-10"></div>
@@ -192,12 +193,12 @@ export default function Home() {
                 <img 
                   src="/images/bn1.png" 
                   alt="Our Trusted Brands" 
-                  className="h-10 sm:h-14 w-auto max-w-none object-contain" 
+                  className="h-16 sm:h-24 w-auto max-w-none object-contain" 
                 />
                 <img 
                   src="/images/bn2.png" 
                   alt="Our Trusted Brands" 
-                  className="h-10 sm:h-14 w-auto max-w-none object-contain" 
+                  className="h-16 sm:h-24 w-auto max-w-none object-contain" 
                 />
               </div>
             ))}
@@ -206,7 +207,7 @@ export default function Home() {
       </div>
 
       {/* INTRO */}
-      <div className="bg-white py-16 sm:py-20 lg:py-24">
+      <div className="bg-white py-16 sm:py-20 lg:py-24 overflow-hidden">
         <div className="container-px grid gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-6 animate-fade-up">
             <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue">{siteConfig.company.name}</p>
@@ -226,15 +227,25 @@ export default function Home() {
               <Button to="/about" variant="outline" className="hover:bg-navy hover:text-white transition-colors">{t('common.learnMore') || 'Learn More'}</Button>
             </div>
           </div>
-          <div className="lg:col-span-6 animate-fade-up delay-200">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl bg-gray-100 group">
-               <img 
+          
+          {/* 👇 ANIMATED IMAGE CONTAINER 👇 */}
+          <div className="lg:col-span-6 animate-fade-up delay-200 relative group perspective-1000">
+            {/* Background glowing effect on hover */}
+            <div className="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-blue/20 to-orange/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"></div>
+            
+            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-lg transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-2xl group-hover:shadow-blue/20">
+               <AnimatedImage 
                  src="/images/cctv.jpg" 
                  alt="CCTV Installation" 
-                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" 
+                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" 
                />
+               
+               {/* Optional: Subtle overlay that fades out on hover */}
+               <div className="absolute inset-0 bg-navy/10 transition-opacity duration-500 group-hover:opacity-0"></div>
             </div>
           </div>
+          {/* 👆 END OF ANIMATED IMAGE CONTAINER 👆 */}
+          
         </div>
       </div>
 
@@ -242,7 +253,7 @@ export default function Home() {
       <div className="bg-light py-16 sm:py-20 lg:py-24">
         <div className="container-px">
           <div className="mb-12 max-w-3xl mx-auto text-center animate-fade-up">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue">Services</p>
+            {/* <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue">Services</p> */}
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">{t('home.featuredServices') || 'Featured Services'}</h2>
             <p className="mt-4 text-base leading-relaxed text-muted">{t('home.featuredServicesSub') || 'Comprehensive solutions.'}</p>
           </div>
@@ -262,7 +273,7 @@ export default function Home() {
         <div className="container-px grid gap-12 lg:grid-cols-2 lg:items-center">
           <div className="animate-fade-up">
             <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 sm:aspect-video lg:aspect-square bg-navy/50 group">
-               <img src="/images/network.jpg" alt="Network Cabling" className="h-full w-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105" />
+               <AnimatedImage src="/images/network.jpg" alt="Network Cabling" className="h-full w-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105" />
             </div>
           </div>
           <div className="animate-fade-up delay-200">
@@ -287,7 +298,7 @@ export default function Home() {
       <div className="bg-light py-16 sm:py-20 lg:py-24">
         <div className="container-px">
           <div className="mb-12 max-w-3xl mx-auto text-center animate-fade-up">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue">Portfolio</p>
+            {/* <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue">Portfolio</p> */}
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">{t('home.projectsTitle') || 'Featured Projects'}</h2>
             <p className="mt-4 text-base leading-relaxed text-muted">{t('home.projectsSub') || 'A snapshot of the work we deliver.'}</p>
           </div>
@@ -303,7 +314,7 @@ export default function Home() {
       </div>
 
       {/* MID-PAGE CTA BANNER */}
-      <section className="bg-blue py-12 animate-fade-up relative overflow-hidden">
+      <section className="bg-navy py-12 animate-fade-up relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.8)_1px,transparent_1px)] bg-[size:20px_20px]"></div>
         <div className="container-px relative z-10 flex flex-col items-center justify-between gap-6 text-center md:flex-row md:text-left">
           <div>
@@ -316,23 +327,28 @@ export default function Home() {
         </div>
       </section>
 
-     {/* TESTIMONIALS */}
-      <div className="bg-light py-16 sm:py-20 lg:py-24">
-        <div className="container-px">
+                       {/* TESTIMONIALS */}
+      <div className="bg-light py-16 sm:py-20 lg:py-24 relative overflow-hidden">
+        <div className="container-px relative z-10">
           <div className="mb-12 max-w-3xl mx-auto text-center animate-fade-up">
             <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue">Testimonials</p>
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">{t('home.testimonialsTitle') || 'What Our Customers Say'}</h2>
             <p className="mt-4 text-base leading-relaxed text-muted">{t('home.testimonialsSub') || 'Building long-term relationships.'}</p>
           </div>
           
-          {/* 👇 Conditional Grid Logic Here 👇 */}
-          <div className={`mx-auto grid gap-6 ${testimonials.length === 1 ? 'max-w-3xl' : 'sm:grid-cols-2'}`}>
-            {testimonials.map((item, i) => <TestimonialCard key={i} item={item} />)}
+          {/* Show only the first 2 testimonials */}
+          <div className="mx-auto grid gap-6 sm:grid-cols-2 max-w-5xl">
+            {testimonials.slice(0, 2).map((item, i) => <TestimonialCard key={i} item={item} />)}
           </div>
-          
+
+          {/* View All Button */}
+          <div className="mt-12 text-center">
+            <Button to="/customers" variant="outline" className="group">
+              View All Reviews <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </Button>
+          </div>
         </div>
       </div>
-
       {/* CTA */}
       <div className="bg-navy py-16 sm:py-20 lg:py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(22,75,255,0.15),transparent_70%)]"></div>

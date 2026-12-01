@@ -19,7 +19,7 @@ const SERVICE_KEYS = [
 
 // Fallback names in case translation fails
 const SERVICE_NAMES = {
-  itConsultancy: 'IT Consultancy',
+  itConsultancy: 'SMB IT Consultancy',
   networkSolutions: 'Network Solutions',
   cctvSolutions: 'CCTV Solutions',
   fireSecurity: 'Fire & Security',

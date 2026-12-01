@@ -55,19 +55,12 @@ export default function Footer() {
         
         
         <div>
-          <div className="flex items-center gap-2.5">
-            <img 
-              src={logo} 
-              alt="NETCOM IT SOLUTIONS" 
-              className="h-10 w-10 rounded-lg bg-white object-contain p-1 sm:h-12 sm:w-12" 
-            />
-            <div className="flex flex-col leading-tight">
-              <span className="text-sm font-extrabold tracking-tight sm:text-base">
-                <span className="text-blue">NET</span>
-                <span className="text-orange">COM</span>
-              </span>
-              <span className="text-[10px] font-semibold uppercase tracking-widest text-white/50">IT Solutions</span>
-            </div>
+          <div className="flex flex-col leading-tight mb-4">
+            <span className="text-lg font-extrabold tracking-tight">
+              <span className="text-blue">NET</span>
+              <span className="text-orange">COM</span>
+              <span className="text-white ml-1">IT SOLUTIONS</span>
+            </span>
           </div>
           
           <p className="mt-4 text-sm leading-relaxed text-white/60">

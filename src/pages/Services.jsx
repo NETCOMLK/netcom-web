@@ -3,28 +3,60 @@ import { useLang } from '../context/LanguageContext'
 import ServiceCard from '../components/cards/ServiceCard'
 import WhatsAppTicketModal from '../components/forms/WhatsAppTicketModal'
 import { serviceKeys } from '../data/services'
-import { MessageCircle } from 'lucide-react'
+import { ShieldCheck, Network, Users, Headphones, MessageCircle } from 'lucide-react'
 
 export default function Services() {
   const { t } = useLang()
   const [isModalOpen, setIsModalOpen] = useState(false)
   
   return (
-    <div className="w-full">
-      {/* HERO */}
-      <div className="relative bg-navy text-white py-24 lg:py-32 overflow-hidden">
+    <div className="w-full overflow-hidden">
+      {/* HERO WITH BACKGROUND IMAGE AND 4 KEY SUBJECTS */}
+      {/* 👇 Restored the spacious padding and min-height 👇 */}
+      <div className="relative bg-navy text-white py-24 lg:py-32 overflow-hidden min-h-[400px] flex items-center">
         <div className="absolute inset-0 z-0">
           <img src="/images/hero-bg.jpg" alt="Services" className="h-full w-full object-cover opacity-30" />
-          <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-transparent"></div>
         </div>
-        <div className="container-px relative z-10">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-orange">Services</p>
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl max-w-3xl">
-            {t('services.heroTitle') || 'Our Services'}
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/70">
-            {t('services.heroSub') || 'End-to-end IT infrastructure, security and networking solutions.'}
-          </p>
+        
+        <div className="container-px relative z-10 w-full">
+          <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+            
+            {/* Left Side: Text */}
+            <div>
+              <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-orange">Our Expertise</p>
+              <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl max-w-3xl">
+                {t('services.heroTitle') || 'Comprehensive IT & Security Solutions'}
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg text-white/70">
+                {t('services.heroSub') || 'Delivering enterprise-grade infrastructure, advanced surveillance, and reliable networking tailored to your business needs.'}
+              </p>
+            </div>
+
+            {/* Right Side: 4 Key Subjects */}
+            <div className="grid gap-4 sm:grid-cols-2 lg:ml-auto lg:max-w-md">
+              {[
+                { Icon: ShieldCheck, label: 'Advanced CCTV', desc: 'IP & Analog Surveillance' },
+                { Icon: Network, label: 'Networking', desc: 'Structured Cabling & Wi-Fi' },
+                { Icon: Users, label: 'Access Control', desc: 'Biometric & Smart Entry' },
+                { Icon: Headphones, label: 'IT Consultancy', desc: 'Strategic Infrastructure' }
+              ].map(({ Icon, label, desc }) => (
+                <div 
+                  key={label} 
+                  className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md transition-all duration-300 hover:bg-white/10 hover:-translate-y-1 hover:border-blue/30 hover:shadow-lg hover:shadow-blue/10"
+                >
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue/20 text-blue transition-colors group-hover:bg-blue group-hover:text-white">
+                    <Icon className="h-6 w-6" />
+                  </span>
+                  <div>
+                    <h3 className="text-sm font-bold text-white">{label}</h3>
+                    <p className="text-xs text-white/60 mt-0.5">{desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
         </div>
       </div>
 
@@ -45,9 +77,9 @@ export default function Services() {
           <div className="rounded-3xl bg-navy p-8 sm:p-12 text-center relative overflow-hidden shadow-2xl">
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(37,211,102,0.15),transparent_70%)]"></div>
             <div className="relative z-10">
-              <h2 className="text-3xl font-bold text-white mb-4">Need immediate assistance?</h2>
+              <h2 className="text-3xl font-bold text-white mb-4">Require Immediate Technical Support?</h2>
               <p className="text-white/70 mb-8 max-w-xl mx-auto">
-                Skip the forms. Send your service request directly to our technical team on WhatsApp and get a fast response.
+                Skip the forms. Log a service ticket directly to our engineering team on WhatsApp and receive a rapid response.
               </p>
               <button 
                 onClick={() => setIsModalOpen(true)}

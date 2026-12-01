@@ -10,7 +10,7 @@ export const translations = {
       inquiry: 'Inquiry', viewDetails: 'View Details', required: 'Required', loading: 'Loading...'
     },
     home: {
-      heroTag: 'IT Infrastructure · Security · Networking',
+      heroTag: ' SMB IT Infrastructure · Security · Networking',
       heroTitle: 'Smart Technology. Secure Connections.',
       heroSubtitle: 'Professional IT infrastructure, CCTV security and networking solutions for businesses across Sri Lanka.',
       heroIntro: 'NETCOM IT SOLUTIONS delivers reliable, enterprise-grade technology installations designed to protect your business and keep it connected.',
@@ -64,7 +64,7 @@ export const translations = {
       detailTitle: 'Service Details', benefits: 'Key Benefits', applications: 'Typical Applications',
       inquire: 'Request This Service', related: 'Related Services',
       items: {
-        itConsultancy: { title: 'IT Consultancy', short: 'Business IT consulting and infrastructure planning.', desc: 'We provide expert business IT consulting, infrastructure planning, and technical support to ensure your technology aligns perfectly with your business goals.', benefits: ['Strategic planning', 'Cost optimization', 'Expert guidance'], apps: ['Businesses', 'Startups', 'Corporate IT'] },
+        itConsultancy: { title: ' SMB IT Consultancy', short: 'Business IT consulting and infrastructure planning.', desc: 'We provide expert business IT consulting, infrastructure planning, and technical support to ensure your technology aligns perfectly with your business goals.', benefits: ['Strategic planning', 'Cost optimization', 'Expert guidance'], apps: ['Businesses', 'Startups', 'Corporate IT'] },
         networkSolutions: { title: 'Network Solutions', short: 'Network design, structured cabling and implementation.', desc: 'Complete network design, structured cabling, and implementation to ensure fast, stable, and secure connectivity across your entire organization.', benefits: ['Stable connectivity', 'Scalable design', 'Secure infrastructure'], apps: ['Offices', 'Branches', 'Enterprise'] },
         cctvSolutions: { title: 'CCTV Solutions', short: 'Advanced video surveillance and remote monitoring.', desc: 'Advanced video surveillance systems with remote monitoring capabilities to protect your assets and ensure complete peace of mind.', benefits: ['Complete coverage', 'Remote monitoring', 'High-definition video'], apps: ['Retail', 'Warehouses', 'Corporate offices'] },
         fireSecurity: { title: 'Fire & Security', short: 'Fire detection, burglar alarms and integrated security.', desc: 'Comprehensive fire detection, burglar alarms, and integrated security systems designed to safeguard lives and property.', benefits: ['Early detection', 'Integrated alarms', 'Life safety'], apps: ['Buildings', 'Factories', 'Commercial spaces'] },

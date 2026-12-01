@@ -1,8 +1,14 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import seoFiles from 'vite-plugin-seo-files'
+
 export default defineConfig({
-  plugins: [react()],
-  server: { port: 5173 },server: {
-    allowedHosts: ['unmixable-flagship-spoon.ngrok-free.dev'],
-  },
+  plugins: [
+    react(),
+    seoFiles({
+      siteUrl: 'https://www.netcomlk.com',
+      generateSitemap: true,
+      generateRobots: true,
+    })
+  ]
 })

@@ -11,9 +11,9 @@ export const siteConfig = {
     hours: 'Mon – Sun: 9:00 AM – 6:00 PM',
 
     social: {
-      facebook: 'https://facebook.com/yourpage',
-      instagram: 'https://instagram.com/yourpage',
-      linkedin: 'https://linkedin.com/company/yourpage'
+      facebook: 'https://www.facebook.com/Netcomitsolutions.lk/',
+      instagram: 'https://www.instagram.com/netcomlk/',
+      linkedin: 'https://www.linkedin.com/in/netcom-it-solutions'
     }
   },
   emailjs: {
