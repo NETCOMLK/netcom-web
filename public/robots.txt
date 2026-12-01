@@ -1,23 +1,22 @@
-# Allow all standard search engines (Google, Bing, etc.)
 User-agent: *
 Allow: /
 
-# OpenAI (ChatGPT)
+# OpenAI
 User-agent: OAI-SearchBot
 Allow: /
 User-agent: GPTBot
 Allow: /
 
-# Google (Gemini)
+# Google Gemini
 User-agent: Google-Extended
 Allow: /
 
-# Anthropic (Claude)
+# Anthropic Claude
 User-agent: ClaudeBot
 Allow: /
-User-agent: Claude-User
-Allow: /
 User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
 Allow: /
 
 # Perplexity
@@ -27,19 +26,21 @@ Allow: /
 # DeepSeek
 User-agent: DeepSeekBot
 Allow: /
-User-agent: deepseek
-Allow: /
 
-# Meta (Facebook AI)
+# Meta AI
 User-agent: meta-externalagent
+Allow: /
+User-agent: meta-webindexer
 Allow: /
 User-agent: meta-externalfetcher
 Allow: /
 
 # Mistral AI
+User-agent: MistralAI-Index
+Allow: /
 User-agent: MistralAI-User
 Allow: /
-User-agent: MistralAI-Index
+User-agent: MistralAI-Training
 Allow: /
 
 Sitemap: https://www.netcomlk.com/sitemap.xml
