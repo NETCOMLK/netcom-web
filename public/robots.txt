@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+<<<<<<< HEAD
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -8,3 +9,48 @@ User-agent: GPTBot
 Disallow: /
 
 Sitemap: https://www.netcomlk.com/sitemap.xml
+=======
+# OpenAI
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: GPTBot
+Allow: /
+
+# Google Gemini
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# DeepSeek
+User-agent: DeepSeekBot
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+Allow: /
+User-agent: meta-webindexer
+Allow: /
+User-agent: meta-externalfetcher
+Allow: /
+
+# Mistral AI
+User-agent: MistralAI-Index
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+User-agent: MistralAI-Training
+Allow: /
+
+Sitemap: https://www.netcomlk.com/sitemap.xml
+>>>>>>> 2c768cab5a2b950a8ee2bc881d57b2abbaa6fe41
