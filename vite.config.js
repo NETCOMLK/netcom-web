@@ -9,6 +9,7 @@ export default defineConfig({
       siteUrl: 'https://www.netcomlk.com',
       generateSitemap: true,
       generateRobots: true,
+      routesFile: 'src/routes-list.js',
     })
   ]
 })

@@ -14,37 +14,37 @@ import Projects from './pages/Projects'
 import Partners from './pages/Partners'
 import Customers from './pages/Customers'
 import Contact from './pages/Contact'
-import NotFound from './pages/NotFound'
 import Legal from './pages/Legal'
+import NotFound from './pages/NotFound'
 
-const PAGE_KEYS = {
-  '/': 'home',
-  '/about': 'about',
-  '/services': 'services',
-  '/projects': 'projects',
-  '/partners': 'partners',
-  '/customers': 'customers',
-  '/contact': 'contact'
+const PAGE_TITLES = {
+  '/': 'Smart Technology. Secure Connections.',
+  '/about': 'About Us',
+  '/services': 'Our Services',
+  '/projects': 'Our Projects',
+  '/partners': 'Technology Partners',
+  '/customers': 'Our Customers',
+  '/contact': 'Contact Us',
+  '/legal': 'Privacy & Terms'
 }
 
 export default function App() {
   const { pathname } = useLocation()
-  const { t, lang } = useLang()
+  const { t } = useLang()
 
+  // 👇 Dynamic Page Title Logic 👇
   useEffect(() => {
-    let title = `${siteConfig.company.name} — ${siteConfig.company.tagline}`
-
-    if (pathname.startsWith('/services/') && pathname.split('/')[2]) {
-      const slug = pathname.split('/')[2]
-      title = `${t(`services.items.${slug}.title`)} | ${siteConfig.company.name}`
-    } else {
-      const key = PAGE_KEYS[pathname]
-      if (key && pathname !== '/') {
-        title = `${t(`nav.${key}`)} | ${siteConfig.company.name}`
-      }
+    let title = `${siteConfig.company.name} | CCTV & Networking Sri Lanka`
+    
+    if (pathname.startsWith('/services/')) {
+      // If it's a service detail page, use a generic title or fetch the service name
+      title = `Service Details | ${siteConfig.company.name}`
+    } else if (PAGE_TITLES[pathname]) {
+      title = `${PAGE_TITLES[pathname]} | ${siteConfig.company.name}`
     }
+
     document.title = title
-  }, [pathname, lang, t])
+  }, [pathname])
 
   return (
     <div className="flex min-h-screen flex-col">

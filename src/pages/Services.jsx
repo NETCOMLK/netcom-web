@@ -4,6 +4,7 @@ import ServiceCard from '../components/cards/ServiceCard'
 import WhatsAppTicketModal from '../components/forms/WhatsAppTicketModal'
 import { serviceKeys } from '../data/services'
 import { ShieldCheck, Network, Users, Headphones, MessageCircle } from 'lucide-react'
+import FAQSection from '../components/sections/FAQSection'
 
 export default function Services() {
   const { t } = useLang()
@@ -70,6 +71,10 @@ export default function Services() {
           </div>
         </div>
       </div>
+
+       {/* 👇 ADD THE FAQ SECTION HERE 👇 */}
+      <FAQSection />
+
 
       {/* QUICK WHATSAPP TICKET CTA */}
       <div className="bg-white py-16">
