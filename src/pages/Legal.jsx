@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ShieldCheck, FileText, ArrowLeft } from 'lucide-react'
+import useSEO from '../hooks/useSEO'
 
 export default function Legal() {
   const [activeTab, setActiveTab] = useState('privacy')

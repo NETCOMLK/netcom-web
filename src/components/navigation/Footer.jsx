@@ -29,6 +29,7 @@ const navLinks = [
   { key: 'home', to: '/' }, { key: 'about', to: '/about' },
   { key: 'services', to: '/services' }, { key: 'projects', to: '/projects' },
   { key: 'partners', to: '/partners' }, { key: 'customers', to: '/customers' },
+  { key: 'blog', to: '/blog' },
   { key: 'contact', to: '/contact' }
 ]
 

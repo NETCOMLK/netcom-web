@@ -1,3 +1,4 @@
+import BlogArticle from './pages/BlogArticle'
 import { useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { useLang } from './context/LanguageContext'
@@ -16,6 +17,8 @@ import Customers from './pages/Customers'
 import Contact from './pages/Contact'
 import Legal from './pages/Legal'
 import NotFound from './pages/NotFound'
+import Blog from './pages/Blog'
+import AreaPage from './pages/AreaPage' 
 
 const PAGE_TITLES = {
   '/': 'Smart Technology. Secure Connections.',
@@ -62,6 +65,10 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/legal" element={<Legal />} />
           <Route path="*" element={<NotFound />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogArticle />} />
+          <Route path="/areas/:city" element={<AreaPage />} />
         </Routes>
       </main>
       <Footer />

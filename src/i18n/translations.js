@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    nav: { home: 'Home', about: 'About', services: 'Services', projects: 'Projects', partners: 'Partners', customers: 'Customers', contact: 'Contact' },
+   nav: { home: 'Home', about: 'About', services: 'Services', projects: 'Projects', partners: 'Partners', customers: 'Customers', blog: 'Blog', contact: 'Contact' },
     common: {
       getInTouch: 'Get in Touch', learnMore: 'Learn More', viewAll: 'View All',
       contactUs: 'Contact Us', exploreServices: 'Explore Our Services',
@@ -143,7 +143,7 @@ export const translations = {
   // SINHALA TRANSLATION (si)
   // ==========================================
   si: {
-    nav: { home: 'මුල් පිටුව', about: 'අපි ගැන', services: 'සේවාවන්', projects: 'ව්‍යාපෘති', partners: 'හවුල්කරුවන්', customers: 'ගනුදෙනුකරුවන්', contact: 'සම්බන්ධ වන්න' },
+    nav: { home: 'මුල් පිටුව', about: 'අපි ගැන', services: 'සේවාවන්', projects: 'ව්‍යාපෘති', partners: 'හවුල්කරුවන්', customers: 'ගනුදෙනුකරුවන්', blog: 'බ්ලොග්', contact: 'සම්බන්ධ වන්න' },
     common: {
       getInTouch: 'අප හා සම්බන්ධ වන්න', learnMore: 'තව දැනගන්න', viewAll: 'සියල්ල බලන්න',
       contactUs: 'අප හා සම්බන්ධ වන්න', exploreServices: 'අපගේ සේවාවන් ගවේෂණය කරන්න',
@@ -254,7 +254,7 @@ export const translations = {
   // TAMIL TRANSLATION (ta)
   // ==========================================
   ta: {
-    nav: { home: 'முகப்பு', about: 'எங்களை பற்றி', services: 'சேவைகள்', projects: 'திட்டங்கள்', partners: 'கூட்டாளர்கள்', customers: 'வாடிக்கையாளர்கள்', contact: 'தொடர்பு' },
+    nav: { home: 'முகப்பு', about: 'எங்களை பற்றி', services: 'சேவைகள்', projects: 'திட்டங்கள்', partners: 'கூட்டாளர்கள்', customers: 'வாடிக்கையாளர்கள்', blog: 'வலைப்பதிவு', contact: 'தொடர்பு' },
     common: {
       getInTouch: 'எங்களை தொடர்பு கொள்ளுங்கள்', learnMore: 'மேலும் அறிக', viewAll: 'அனைத்தையும் காண்க',
       contactUs: 'எங்களை தொடர்பு கொள்ளுங்கள்', exploreServices: 'எங்கள் சேவைகளை ஆராயுங்கள்',

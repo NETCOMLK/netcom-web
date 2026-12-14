@@ -8,11 +8,18 @@ import WhatsAppTicketModal from '../forms/WhatsAppTicketModal'
 import { siteConfig } from '../../config/siteConfig'
 import logoFull from '../../assets/logo-full.png' 
 
-const links = ['home', 'about', 'services', 'projects', 'partners', 'customers', 'contact']
+// 👇 Added 'blog' to the links array 👇
+const links = ['home', 'about', 'services', 'projects', 'partners', 'customers', 'blog', 'contact']
+
 const paths = {
-  home: '/', about: '/about', services: '/services',
-  projects: '/projects', partners: '/partners',
-  customers: '/customers', contact: '/contact'
+  home: '/', 
+  about: '/about', 
+  services: '/services',
+  projects: '/projects', 
+  partners: '/partners',
+  customers: '/customers', 
+  blog: '/blog', // 👈 Added the route path
+  contact: '/contact'
 }
 
 export default function Navbar() {
@@ -41,13 +48,13 @@ export default function Navbar() {
             <img 
               src={logoFull} 
               alt="NETCOM IT SOLUTIONS" 
-              // 👇 Added mix-blend-multiply to remove the white box 👇
               className="h-10 sm:h-12 w-auto object-contain mix-blend-multiply" 
             />
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden items-center gap-2 lg:flex" aria-label="Main navigation">
+          {/* 👇 Reduced gap from gap-2 to gap-1 to fit the new link 👇 */}
+          <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
             {links.map((k) => (
               <NavLink
                 key={k}
@@ -76,7 +83,7 @@ export default function Navbar() {
             {/* Support Link */}
             <button
               onClick={() => setIsSupportModalOpen(true)}
-              className="flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-bold text-orange transition-colors hover:bg-orange/5 hover:text-orange-dark"
+              className="ml-1 flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-bold text-orange transition-colors hover:bg-orange/5 hover:text-orange-dark"
             >
               <Headset className="h-4 w-4" />
               Support

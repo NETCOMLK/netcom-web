@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Home, ArrowLeft, MessageCircle } from 'lucide-react'
 import Button from '../components/common/Button'
+import useSEO from '../hooks/useSEO'
 
 export default function NotFound() {
   return (
@@ -27,7 +28,7 @@ export default function NotFound() {
           <Button to="/" variant="primary" size="lg" className="w-full sm:w-auto shadow-lg shadow-blue/20">
             <Home className="h-5 w-5" /> Back to Home
           </Button>
-          <Button to="/contact" variant="outline" size="lg" className="w-full sm:w-auto border-white/20 text-white hover:bg-white hover:text-navy">
+          <Button to="/contact" variant="outline" size="lg" className="w-full sm:w-auto border-white/20 text-black hover:bg-white hover:text-navy">
             Contact Support
           </Button>
         </div>

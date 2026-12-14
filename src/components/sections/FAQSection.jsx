@@ -4,7 +4,7 @@ import { ChevronDown } from 'lucide-react'
 const FAQ_DATA = [
   {
     question: "Do you provide CCTV installation in Colombo and other districts?",
-    answer: "Yes, NETCOM IT Solutions provides CCTV installation, maintenance, and networking services across Colombo, Malabe, and all 25 districts of Sri Lanka."
+    answer: "Yes, NETCOM IT Solutions provides CCTV installation and maintenance across Colombo, Mawanella, and all 25 districts of Sri Lanka."
   },
   {
     question: "What is the price of a CCTV camera system in Sri Lanka?",

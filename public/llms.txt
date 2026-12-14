@@ -14,6 +14,7 @@
 - [Partners](https://www.netcomlk.com/partners): Our authorized technology partners and brands.
 - [Customers](https://www.netcomlk.com/customers): Client reviews and trusted businesses.
 - [Contact](https://www.netcomlk.com/contact): Contact information, email, and office location.
+- [Knowledge Hub](https://www.netcomlk.com/blog): Technology guides and IT insights.
 
 ## Core Services
 We provide end-to-end technology solutions, including:

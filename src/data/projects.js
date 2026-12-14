@@ -44,7 +44,7 @@ export const projects = [
     title: 'Warehouse Surveillance',
     category: 'cctv',
     location: 'Kurunegala',
-    description: 'CCTV coverage across warehouse zones (placeholder).',
+    description: 'CCTV coverage across warehouse zones.',
     image: '/images/projects/ipcam.jpeg'
   }
 ]

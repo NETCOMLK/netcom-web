@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { useLang } from '../context/LanguageContext'
 import ProjectCard from '../components/cards/ProjectCard'
+import ScrollReveal from '../components/common/ScrollReveal' // 👈 Imported
+import useSEO from '../hooks/useSEO' // 👈 Imported
 import { projects, projectCategories } from '../data/projects'
 import { CheckCircle2, MapPin, Briefcase, Calendar } from 'lucide-react'
 
@@ -8,11 +10,26 @@ export default function Projects() {
   const [active, setActive] = useState('all')
   const { t } = useLang()
   
+  // 👈 Added useSEO
+  useSEO({
+    title: 'Our Projects | CCTV & Network Installations | NETCOM',
+    description: 'View our portfolio of completed IT infrastructure, CCTV surveillance, and structured cabling projects across Sri Lanka.',
+    path: '/projects'
+  })
+  
   if (!projects) return <div className="p-20 text-center text-red-500 font-bold">Error: Projects data not found.</div>
   const filtered = active === 'all' ? projects : projects.filter((p) => p.category === active)
 
-  return (
-    <div className="w-full">
+return (
+    <div className="w-full overflow-hidden">
+      
+      {/* 👇 ADDED CSS HERE 👇 */}
+      <style>{`
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-up { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }
+        .delay-200 { animation-delay: 200ms; }
+      `}</style>
+
       {/* HERO */}
       <div className="relative bg-navy text-white py-24 lg:py-32 overflow-hidden min-h-[300px] flex items-center">
         <div className="absolute inset-0 z-0">
@@ -22,14 +39,13 @@ export default function Projects() {
         
         <div className="container-px relative z-10 w-full">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
-            <div>
+            <div className="animate-fade-up">
               <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-orange">Portfolio</p>
               <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl max-w-3xl">Our Projects</h1>
               <p className="mt-6 max-w-2xl text-lg text-white/70">A selection of the work we deliver across Sri Lanka.</p>
             </div>
 
-            {/* Right Side: 4 Glass Cards */}
-            <div className="grid gap-4 sm:grid-cols-2 lg:ml-auto lg:max-w-md">
+            <div className="grid gap-4 sm:grid-cols-2 lg:ml-auto lg:max-w-md animate-fade-up delay-200">
               {[
                 { Icon: Briefcase, label: '1000+', desc: 'Projects Completed' },
                 { Icon: MapPin, label: '25', desc: 'Districts Covered' },
@@ -49,10 +65,10 @@ export default function Projects() {
         </div>
       </div>
 
+
       {/* MAIN CONTENT */}
       <div className="bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-px">
-          
 
           <div className="mb-8 flex flex-wrap gap-2">
             <button onClick={() => setActive('all')} className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${active === 'all' ? 'bg-navy text-white' : 'bg-light text-navy/70 hover:bg-navy/10'}`}>All</button>
@@ -65,7 +81,11 @@ export default function Projects() {
             {filtered.length === 0 ? (
               <p className="col-span-full py-12 text-center text-muted">No projects found.</p>
             ) : (
-              filtered.map((p) => <ProjectCard key={p.id} project={p} />)
+              filtered.map((p, i) => (
+                <ScrollReveal key={p.id} delay={(i % 3) * 100}>
+                  <ProjectCard project={p} />
+                </ScrollReveal>
+              ))
             )}
           </div>
         </div>
